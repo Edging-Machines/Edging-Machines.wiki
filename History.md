@@ -2,8 +2,7 @@
 
 ***
 
-December 1980 - This study finds that using an inflatable anal buttplug, anal contractions can be used to detect orgasm: 
-https://link.springer.com/article/10.1007/BF01542155.
+December 1980 - [This study](https://link.springer.com/article/10.1007/BF01542155) finds that using an inflatable anal buttplug, anal contractions can be used to detect orgasm.
 ***
 May 2016 - [@Rhobot](https://github.com/nogasm) creates the [Open source Nogasm device](https://github.com/nogasm/nogasm) and began selling them [(No longer selling them here)](https://www.tindie.com/products/NedS/nogasm-v1/).
 ***
