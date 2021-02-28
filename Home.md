@@ -1,3 +1,7 @@
+# Quick Start Guide
+
+***
+
 ## What Edging Device Should I Purchase?
 ### Best option for an [Edging Detector](https://github.com/Edging-Machines/Edging-Machines/wiki/Terminology#edging-detection) for recording data to improve [Edging Detection](https://github.com/Edging-Machines/Edging-Machines/wiki/Terminology#edging-detection) algorithms:
 * [Edge-o-Matic Arduino Pressure Shield](https://github.com/MausTec/eom-uno-pressure-shield) (A DIY kit option or an assembled option for slightly more money).
